@@ -79,7 +79,7 @@ public:
     GATE_SIXTEENTH,
     GATE_DOTTED_SIXTEENTH,
     GATE_CC,
-    GATE_PAD,
+    GATE_MANUAL,
     NUM_GATE_TYPES,
   };
 
@@ -151,7 +151,7 @@ public:
         "1/16",
         "1/16.",
         "CC",
-        "PAD",
+        "MANUAL",
     };
 
     switch (index)
